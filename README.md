@@ -282,4 +282,5 @@ Emoji:
 
      
 
-:mask:  Friend1's change: add a new line
+Friend1's change: add a new line
+Friend2's change: add a different line
