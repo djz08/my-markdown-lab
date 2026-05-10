@@ -283,5 +283,9 @@ Emoji:
 
      
 
+<<<<<<< HEAD
 Friend1's change: add a new line
 Friend2's change: add a different line
+=======
+:mask:  Miao Chunrui  20242170
+>>>>>>> origin/friend1
